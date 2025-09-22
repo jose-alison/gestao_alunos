@@ -1,0 +1,23 @@
+[project]
+name = "gestao-alunos"
+version = "0.1.0"
+description = "Project for schools and clubs management"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "django>=5.2.6",
+    "django-environ>=0.12.0",
+]
+
+[dependency-groups]
+dev = [
+    "commitizen>=4.9.1",
+]
+
+[tool.commitizen]
+name = "cz_conventional_commits"
+tag_format = "$version"
+version_scheme = "semver"
+version_provider = "uv"
+update_changelog_on_bump = true
+major_version_zero = true
